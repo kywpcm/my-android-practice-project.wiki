@@ -162,3 +162,156 @@ TabsAdapter.java 파일 있음
 = Details =
 
   * 
+
+#summary 06.ComponentTest
+액티비티, 서비스, 브로드캐스트 리시버와 같은 컴포넌트 사용 예제. 아직 Notification 기능 추가되기 전, ComponentNotiSample 프로젝트에서 추가 됨.
+
+= Introduction =
+
+액티비티, 서비스, 브로드캐스트 리시버와 같은 컴포넌트 사용 예제. 아직 Notification 기능 추가되기 전, ComponentNotiSample 프로젝트에서 추가 됨.
+
+
+= Details =
+
+  * 
+
+#summary 06-01.BackgroundThreadSample
+기본적인 백그라운드 스레드, 핸들러 사용. Runnable 객체 구현. AsyncTask 구현. back키 두 번 누르는 처리 등
+
+= Introduction =
+
+기본적인 백그라운드 스레드, 핸들러 사용
+Runnable 객체 구현
+AsyncTask 구현
+back키 두 번 누르는 처리 등
+
+
+= Details =
+
+  * 
+
+#summary 07.NetworkSamplePrototype
+클라이언트에서 네트워크를 사용할 때의 기법, 프로토타입. 주석 처리 완료
+
+= Introduction =
+
+클라이언트에서 네트워크를 사용할 때의 기법, 프로토타입. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 08.NetworkParserSample
+네트워크 파싱해서 리스트뷰에 보여주기, 여러 종류의 parser 코드(.java) 패키지 있음, 이미지 파싱은 없음. SKP 오픈 API - 멜론 오픈 API 사용. 여러 parser들 중, SAX parser, Gson parser 이용. xml, json 형태의 컨텐츠 파싱 사용법. 주석 처리 완료
+
+= Introduction =
+
+네트워크 파싱해서 리스트뷰에 보여주기, 여러 종류의 parser 코드(.java) 패키지 있음, 이미지 파싱은 없음
+
+
+= Details =
+
+  * SKP 오픈 API - 멜론 오픈 API 사용
+  * 여러 parser들 중, SAX parser, Gson parser 이용
+  * xml, json 형태의 컨텐츠 파싱 사용법
+  * 주석 처리 완료
+
+#summary 09-1.NetworkImageParserSample
+네트워크 이미지 파싱 샘플, 이미지 파싱할 때 고려되는 여러가지 이슈들을 보완하지 않은 버전. NetworkImageParserSolvedIssueSample 이슈 해결 프로젝트. NaverBookSearch 프로젝트의 base. 주석 처리 완료
+
+= Introduction =
+
+네트워크 이미지 파싱 샘플, 이미지 파싱할 때 고려되는 여러가지 이슈들을 보완하지 않은 프로젝트
+
+
+= Details =
+
+  * 주석 처리 완료
+  * NaverBookSearch 프로젝트의 base
+  * NetworkImageParserSolvedIssueSample 이슈 해결 프로젝트
+
+#summary 09-2.NetworkImageParserSolvedIssueSample
+이미지 캐싱 등 이미지 파싱 관련 이슈 해결된 프로젝트. NetworkImageParserSample - 이슈 미해결 프로젝트
+
+= Introduction =
+
+이미지 캐싱 등 이미지 파싱 관련 이슈 해결된 프로젝트
+
+
+= Details =
+
+  * NetworkImageParserSample - 이슈 미해결 프로젝트
+
+#summary 09-3.NaverBookSearch
+그냥 NetworkImageParserSample copy&paste한 프로젝트, 2차 과제
+
+= Introduction =
+
+그냥 NetworkImageParserSample copy&paste한 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 10.DatabaseSample
+기본적인 SQLite 데이터베이스 사용 샘플 프로젝트, SQLiteOpenHelper 클래스 사용함. 주석 처리 완료
+
+= Introduction =
+
+기본적인 SQLite 데이터베이스 사용 샘플 프로젝트
+SQLiteOpenHelper 클래스 사용함
+주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 11.DatabaseSimpleCursorAdapterSample
+DatabaseSample 프로젝트에 Cursor만 추가 됨. SimpleCursorAdapter 사용. DatabaseManager 클래스에 onCompleted() 메소드를 가지고 있는 OnQueryCompleteListener 인터페이스 정의. DB 작업을 다른 스레드에서 처리함. 주석 처리 완료
+
+= Introduction =
+
+DatabaseSample 프로젝트에 Cursor만 추가 됨. SimpleCursorAdapter 사용. DatabaseManager 클래스에 onCompleted() 메소드를 가지고 있는 OnQueryCompleteListener 인터페이스 정의. DB 작업을 다른 스레드에서 처리함. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 12.SharedPreferencesSamplePrototype
+SharedPreferences 사용의 프로토타입, 클래스 따로 만들어서 사용
+
+= Introduction =
+
+SharedPreferences 사용의 프로토타입, 클래스 따로 만들어서 사용
+
+
+= Details =
+
+  * 
+
+#summary 13.ContentGetSample
+컨텐트 프로바이더와 로더 사용, 전화번호부 가져오기, 자동완성 같은 기능이 구현되어 있음
+
+= Introduction =
+
+컨텐트 프로바이더와 로더 사용, 전화번호부 가져오기, 자동완성 같은 기능이 구현되어 있음
+
+
+= Details =
+
+  * 알고 있어야 한다고 함
+
+#summary 14.ComponentNotiSample
+ComponentTest 프로젝트에 Notification 기능 추가
+
+= Introduction =
+
+ComponentTest 프로젝트에 Notification 기능 추가
+
+= Details =
+
+  * 
