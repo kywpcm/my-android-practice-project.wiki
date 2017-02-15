@@ -656,3 +656,169 @@ SoundPoolUsing(게임 효과음 등) 예제
 = Details =
 
   * 
+
+#summary 40-1.AndroidClientEchoActivity
+안드로이드 에코 클라이언트 프로젝트
+
+= Introduction =
+
+안드로이드 에코 클라이언트 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 40-2.JavaServerEcho
+자바 에코 서버 프로젝트
+
+= Introduction =
+
+자바 에코 서버 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 41-1.TCPChattingClient
+안드로이드 TCP 채팅 클라이언트
+
+= Introduction =
+
+안드로이드 TCP 채팅 클라이언트
+
+
+= Details =
+
+  * 
+
+#summary 41-2.TCPChattingServer
+자바 TCP 채팅 서버
+
+= Introduction =
+
+자바 TCP 채팅 서버
+
+
+= Details =
+
+  * 
+
+#summary 42.HTTPImageStream
+톰캣 서버, XmlPullParser, 세마포어 기법을 통한 생산자 스레드와 소비자 스레드를 구현한 프로젝트. ArrayList를 큐 처럼 사용하는 팁도 있음. 소녀시대 이미지를 파싱하여 보여준다.
+
+= Introduction =
+
+톰캣 서버, XmlPullParser, 세마포어 기법을 통한 생산자 스레드와 소비자 스레드를 구현한 프로젝트. ArrayList를 큐 처럼 사용하는 팁도 있음. 소녀시대 이미지를 파싱하여 보여준다.
+
+
+= Details =
+
+  * 
+
+#summary 43.SensorList
+단말에서 지원하는 센서들의 리스트를 출력하는 예제. 프로안드로이드4 예제. 주석 처리 완료
+
+= Introduction =
+
+단말에서 지원하는 센서들의 리스트를 출력하는 예제
+프로안드로이드4 예제
+주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 44.AccelerometerSensor
+가속도 센서의 간단한 사용 예제. 프로안드로이드4 예제. 주석 처리 완료
+
+= Introduction =
+
+가속도 센서의 간단한 사용 예제
+프로안드로이드4 예제
+주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 45.GravityDemo
+로우패스필터 적용. 더 정확한 중력값 추출. raw 값과 중력값의 차를 이용해 모션 가속도를 추출. 프로안드로이드4 예제. 주석 처리 완료
+
+= Introduction =
+
+로우패스필터 적용. 더 정확한 중력값 추출.
+raw 값과 중력값의 차를 이용해 모션 가속도를 추출
+프로안드로이드4 예제
+주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 46.BluetoothChat
+블루투스 사용의 프로토타입적 예제. 안드로이드 샘플 코드. 주석 처리 완료
+
+= Introduction =
+
+블루투스 사용의 프로토타입적 예제
+안드로이드 샘플 코드
+주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 48.JDBCTest
+MySQL JDBC 연결을 테스트한 자바 프로젝트. MySQL 커넥터 for Java 라이브러리 있음.
+
+= Introduction =
+
+MySQL JDBC 연결을 테스트한 자바 프로젝트. MySQL 커넥터 for Java 라이브러리 있음.
+
+
+= Details =
+
+  * 
+
+#summary 49.JSPTest
+JSPTest 자바 프로젝트
+
+= Introduction =
+
+JSPTest 자바 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 50.TAcademyNetworkExample
+t아카데미 네트워크 예제 샘플
+
+= Introduction =
+
+t아카데미 네트워크 예제 샘플
+
+
+= Details =
+
+  * 
+
+#summary 51.MyGridViewTest
+안드로이드 그리드뷰 샘플 프로젝트
+
+= Introduction =
+
+안드로이드 그리드뷰 샘플 프로젝트
+
+
+= Details =
+
+  * 
+
