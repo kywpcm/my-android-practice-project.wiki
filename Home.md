@@ -497,3 +497,162 @@ AsyncTask의 프로토타입적 구현. 참고하기 좋음
 
   * 
 
+#summary 28.AndroidAnimationProject
+안드로이드 애니메이션에 관한 다양한 예제. 양도 많고, 참고하기 좋음
+
+= Introduction =
+
+안드로이드 애니메이션에 관한 다양한 예제. 양도 많고, 참고하기 좋음
+
+
+= Details =
+
+  * 
+
+#summary 29.TouchEventProject
+안드로이드 터치 관련 예제 프로젝트. 멀티터치 줌인/줌아웃 등
+
+= Introduction =
+
+안드로이드 터치 관련 예제 프로젝트
+멀티터치 줌인/줌아웃 등
+
+
+= Details =
+
+  * 
+
+#summary 30.SimplePreferences
+간단한 Preferences 사용 예제
+
+= Introduction =
+
+간단한 Preferences 사용 예제
+
+
+= Details =
+
+  * 
+
+#summary 31.PreferenceActivity
+PreferenceActivity 사용 예제
+
+= Introduction =
+
+PreferenceActivity 사용 예제
+
+
+= Details =
+
+  * 
+
+#summary 32.SQLBasicDatabase
+표 SQLite 데이터베이스 사용 예제. UI 없는 로그캣 버전. 테이블 2개 사용 함. CRUD 기능이 잘 구현 되어 있음. SQLiteOpenHelper는 사용 안함. 주석 처리 완료
+
+= Introduction =
+
+표 SQLite 데이터베이스 사용 예제. UI 없는 로그캣 버전. 테이블 2개 사용 함. CRUD 기능이 잘 구현 되어 있음. SQLiteOpenHelper는 사용 안함. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 33.SQLiteNoCursorAdapter
+어댑터를 사용하지 않고, 위젯과 데이터의 연동을 수동으로 처리. AutoCompleteTextView 처리. SQLiteOpenHelper 사용. 테이블 2개 사용. 삭제 처리 등 좋은 참고 프로젝트. 주석 처리 완료
+
+= Introduction =
+
+어댑터를 사용하지 않고, 위젯과 데이터의 연동을 수동으로 처리. AutoCompleteTextView 처리. SQLiteOpenHelper 사용. 테이블 2개 사용. 삭제 처리 등 좋은 참고 프로젝트. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 34.SQLiteSimpleCursorAdapter
+SQLiteNoCursorAdapter 프로젝트에 안드로이드 SimpleCursorAdapter를 적용한 프로젝트. deprecated 된 메소드 사용에 관한 주의할 내용이 들어 있음. 리스트뷰의 속성에 Devider 사용. 삭제 버튼 클릭 시 다이얼로그 뜨고 데이터 삭제 됨. 주석 처리 완료
+
+= Introduction =
+
+SQLiteNoCursorAdapter 프로젝트에 안드로이드 SimpleCursorAdapter를 적용한 프로젝트. deprecated 된 메소드 사용에 관한 주의할 내용이 들어 있음. 리스트뷰의 속성에 Devider 사용. 삭제 버튼 클릭 시 다이얼로그 뜨고 데이터 삭제 됨. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 34-1.SQLiteCustomCursorAdapter
+사용자 정의 커서 어댑터를 적용한 예제. CursorAdapter를 상속 받은 CustomCursorAdapter 클래스 작성. newView, bindView 메소드 사용. 주석 처리 완료
+
+= Introduction =
+
+사용자 정의 커서 어댑터를 적용한 예제. CursorAdapter를 상속 받은 CustomCursorAdapter 클래스 작성. newView, bindView 메소드 사용. 주석 처리 완료
+
+
+= Details =
+
+  * 주석 처리 완료
+
+#summary 35.SQLiteFinalProject
+SQLite 데이터베이스와 커서 사용의 마지막 프로젝트
+
+= Introduction =
+
+SQLite 데이터베이스와 커서 사용의 마지막 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 36.CustomContentProvider
+사용자 정의 컨텐트 프로바이더 예제
+
+= Introduction =
+
+사용자 정의 컨텐트 프로바이더 예제
+
+
+= Details =
+
+  * 
+
+#summary 37.AndroidMultiMediaProject
+프로젝트 내 MediaPlayer(mp3 player) 예제. 강사님 FM 실전 코딩 프로젝트. AudioRecoderActivity(custom 녹음기) 예제. SoundPoolUsing(게임 효과음 등) 예제
+
+= Introduction =
+
+프로젝트 내 MediaPlayer(mp3 player) 예제
+강사님 FM 실전 코딩 프로젝트
+AudioRecoderActivity(custom 녹음기) 예제
+SoundPoolUsing(게임 효과음 등) 예제
+
+
+= Details =
+
+  * 
+
+#summary 38.NotificationApp
+간단한 noti에 관련된 괜찮은 예제 프로젝트
+
+= Introduction =
+
+간단한 noti에 관련된 괜찮은 예제 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 39.SimpleAlarmManagerActivity
+간단한 AlarmManager 활용 예제
+
+= Introduction =
+
+간단한 AlarmManager 활용 예제
+
+
+= Details =
+
+  * 
