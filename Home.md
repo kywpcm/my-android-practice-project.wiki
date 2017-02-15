@@ -315,3 +315,185 @@ ComponentTest 프로젝트에 Notification 기능 추가
 = Details =
 
   * 
+
+#summary 15.AlarmSample
+AlarmManager를 사용한 알람 샘플 프로젝트, 서비스를 깨워줌
+
+= Introduction =
+
+AlarmManager를 사용한 알람 샘플 프로젝트, 서비스를 깨워줌
+
+
+= Details =
+
+  * 
+
+#summary 16.BasicAppWidgetSample
+AlarmManager와 서비스를 이용한 기본적인 앱 위젯 샘플 프로젝트
+
+= Introduction =
+
+AlarmManager와 서비스를 이용한 기본적인 앱 위젯 샘플 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 17.LocationSamplePrototype
+requestLocationUpdates(), requestSingleUpdate()->로케이션 리스너를 쓰는 경우->한번만 업데이트하고 그만 둘 경우, requestSingleUpdate()->펜딩 인텐트 쓰는 경우->서비스에서 지속적으로 업데이트하고 싶은 경우 등에 대한 프로토타입성 프로젝트
+
+= Introduction =
+
+requestLocationUpdates(), requestSingleUpdate()->로케이션 리스너를 쓰는 경우->한번만 업데이트하고 그만 둘 경우, requestSingleUpdate()->펜딩 인텐트 쓰는 경우->서비스에서 지속적으로 업데이트하고 싶은 경우 등에 대한 프로토타입성 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 18.LocationSampleWithProximityAlert
+proximityAlert 사용 등 lbs 응용 프로젝트
+
+= Introduction =
+
+proximityAlert 사용 등 lbs 응용 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 19.SimpleTMapSample
+T map 오픈 API 이용, 아주 간단한 구현
+
+= Introduction =
+
+T map 오픈 API 이용, 아주 간단한 구현
+
+
+= Details =
+
+  * 
+
+#summary 20.TMapPOIAndRouteSample
+POI(Point Of Interest)와 경로 기능 적용된 T map 프로젝트
+
+= Introduction =
+
+POI(Point Of Interest)와 경로 기능 적용된 T map 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 21.BasicGoogleMapSample
+BasicGoogleMapSample 프로젝트
+
+= Introduction =
+
+BasicGoogleMapSample 프로젝트
+
+
+= Details =
+
+  * 
+
+#summary 22.ComponentSample
+안드로이드 기본적인 컴포넌트 사용, t아카데미 안드로이드 전문가 과정 1차 과제
+
+= Introduction =
+
+안드로이드 기본적인 컴포넌트 사용, t아카데미 안드로이드 전문가 과정 1차 과제
+
+
+= Details =
+
+  * 
+
+#summary 23.AndroidCustomIntentSample
+자바 프로젝트, 자바로 간단한 인텐트를 직접 만들어 사용하는 예제
+
+= Introduction =
+
+자바 프로젝트, 자바로 간단한 인텐트를 직접 만들어 사용하는 예제
+
+
+= Details =
+
+  * 
+
+#summary 24.SimpleViewWidget
+안드로이드의 기본적인 뷰 위젯들에 관한 예제. 프로토타입적이고, 양이 많아서 참고용으로 좋음
+
+= Introduction =
+
+안드로이드의 기본적인 뷰 위젯들에 관한 예제. 프로토타입적이고, 양이 많아서 참고용으로 좋음
+
+
+= Details =
+
+  * 
+
+#summary 25.SimpleLayout
+안드로이드 기본적인 레이아웃에 관한 예제. 프로토타입적. 강사님 계산기 리소스 있음
+
+= Introduction =
+
+안드로이드 기본적인 레이아웃에 관한 예제. 프로토타입적. 강사님 계산기 리소스 있음
+
+
+= Details =
+
+  * 
+
+#summary 25-1.MyCalculator
+표 강사님 리소스로 안드로이드 계산기 구현. 2차 과제. 무조건 수정 필요
+
+= Introduction =
+
+강사님 리소스로 안드로이드 계산기 구현. 2차 과제. 무조건 수정 필요
+
+
+= Details =
+
+  * 
+
+#summary 26.AndroidThreadUsingActivity
+AsyncTask의 프로토타입적 구현. 참고하기 좋음
+
+= Introduction =
+
+AsyncTask의 프로토타입적 구현. 참고하기 좋음
+
+
+= Details =
+
+  * 
+
+#summary 26-1.MassFileCopyExample
+약 20MB의 파일을 sdcard에서 sdcard의 특정 폴더에 copy하는 예제. 백그라운드 스레드 사용과 파일 입출력을 활용함. 3차 과제
+
+= Introduction =
+
+약 20MB의 파일을 sdcard에서 sdcard의 특정 폴더에 copy하는 예제
+백그라운드 스레드 사용과 파일 입출력을 활용함. 3차 과제
+
+
+= Details =
+
+  * 
+
+#summary 27.AndroidWidgetExpansion
+안드로이드 custom 확장 위젯. ListView와 어댑터의 응용 및 확장 등
+
+= Introduction =
+
+안드로이드 custom 확장 위젯. ListView와 어댑터의 응용 및 확장 등
+
+
+= Details =
+
+  * 
+
