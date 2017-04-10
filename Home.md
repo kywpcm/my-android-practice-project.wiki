@@ -1,4 +1,4 @@
-#summary 01.MultipleChoiceListView
+# summary 01.MultipleChoiceListView
 리스트뷰의 아이템 선택 시, 멀티 초이스 가능. 리스트 아이템의 백드라운드 컬러 변경 가능. 주석 처리 완료
 
 = Introduction =
